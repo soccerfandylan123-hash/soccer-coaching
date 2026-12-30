@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Coach Dylan Soccer</title>
+<meta name="claude:search" content="Website for Coach Dylan Soccer, one-on-one soccer coaching in Tallahassee. People see what is on offer, message the coach, or fill in a short sign-up form that writes a text or email. Green pitch poster look with a large ball, cones and a goal. Also a landing page or booking page for a private trainer.">
+<meta name="description" content="One-on-one soccer coaching in Tallahassee with Coach Dylan. Sign up for a session or course, or send a message.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--pitch:#0c6b3c;--deep:#073f26;--chalk:#fff;--sun:#ffd43a;--cone:#ff5a1f;--ink:#0d2318}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--chalk);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,76px)}h1 span{white-space:nowrap}h2{font-size:clamp(34px,4vw,50px)}h3{font-size:28px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.wrap{max-width:1160px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:8px;background:var(--sun);color:var(--ink);font:700 18px Barlow,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:var(--deep);color:#fff}.btn:hover{filter:brightness(1.07)}
+:focus-visible{outline:3px solid var(--cone);outline-offset:3px}
+#draft{background:var(--sun);padding:10px max(5vw,16px);font-weight:600;font-size:15px}
+.blank{background:#fff3b8;color:#4d3a00;padding:1px 7px;border-radius:4px;font-weight:600}
+header{position:relative;background:#8fd0ea;overflow:hidden;min-height:min(780px,94vh);display:flex;flex-direction:column}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+nav,.hero{position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:14px max(5vw,16px);font-weight:600}
+nav b{font:800 27px "Barlow Condensed","Arial Narrow",sans-serif;margin-right:auto}
+nav a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.hero{padding:clamp(20px,4vw,56px) max(5vw,16px);display:grid;gap:18px;justify-items:start;max-width:760px}
+.hero p{font-size:20px;font-weight:500;max-width:34ch}
+#offers{background:var(--pitch);color:#fff}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:34px;margin-top:34px}
+.three article{border-top:4px solid #fff;padding-top:18px;display:flex;flex-direction:column;gap:10px}
+.three article p:last-child{margin-top:auto;font-weight:700}
+.steps{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:30px}
+.steps svg{height:62px;display:block;margin-bottom:12px}
+#classes{background:var(--sun)}
+.class{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:18px 0;border-bottom:2px solid var(--ink)}
+.empty{margin-top:26px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;border-block:2px solid var(--ink);padding:24px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px)}
+.two>div{display:grid;gap:16px;align-content:start}
+details{border-bottom:1px solid #b9cbc0;padding:14px 0}summary{font-weight:700;cursor:pointer;min-height:30px}details p{padding-top:8px}
+#signup{background:var(--deep);color:#fff}
+form{display:grid;gap:16px;background:#fff;color:var(--ink);padding:clamp(18px,3vw,32px);border-radius:12px}
+label{display:grid;gap:5px;font-weight:600}
+input,select,textarea{font:16px Barlow,Arial,sans-serif;min-height:46px;padding:10px 12px;border:2px solid #7c9486;border-radius:7px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:92px;resize:vertical}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+#ready{display:grid;gap:12px;background:#e8f5ec;padding:18px;border-radius:8px}#ready[hidden]{display:none}
+#ready pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font:16px/1.5 Barlow,Arial,sans-serif}.row{display:flex;flex-wrap:wrap;gap:10px}
+.contact{font-size:21px;font-weight:600;display:grid;gap:8px}
+footer{background:var(--deep);color:#cfe5d7;padding:22px max(5vw,16px);border-top:1px solid #2b6447;font-size:15px}
+@media(max-width:640px){nav a{display:none}nav a.keep{display:inline-flex}header{min-height:720px}.hero p{max-width:30ch}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div id="draft" hidden>Preview only. A phone number or email still needs to be added.</div>
+<header>
+<svg viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7cc6e8"/><stop offset="1" stop-color="#e2f4f3"/></linearGradient><linearGradient id="grass" x2="0" y2="1"><stop stop-color="#2c9a52"/><stop offset="1" stop-color="#0c6b3c"/></linearGradient><radialGradient id="ball" cx=".33" cy=".26" r=".85"><stop stop-color="#fff"/><stop offset=".62" stop-color="#eef2f0"/><stop offset="1" stop-color="#a9bbb3"/></radialGradient><clipPath id="c"><circle cx="1130" cy="590" r="165"/></clipPath><pattern id="net" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0h22v22" fill="none" stroke="#fff" stroke-width="2" opacity=".75"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0h1440v800H0z"/><circle cx="1240" cy="130" r="62" fill="#fff6c9"/>
+<path fill="#9fd3bd" d="M0 455q90-80 190-40 80-85 190-20 110-70 210 0 110-90 230-10 120-80 230 0 110-70 210 10 80-50 180 0v120H0z"/>
+<path fill="#5fae82" d="M0 480q120-60 230-12 140-55 260 5 130-60 270-4 140-50 270 4 120-55 230 0 90-32 180 6v90H0z"/>
+<path fill="url(#grass)" d="M0 500q720-34 1440 0v300H0z"/>
+<path fill="#fff" opacity=".09" d="M330 489h190L250 800H-60zM700 485h190l70 315H640zM1070 487h190l340 313h-310z"/>
+<path fill="url(#net)" d="M800 340h390l-32 158H832z"/><path d="M792 512V334h406v178" fill="none" stroke="#fff" stroke-width="12"/><path d="M1204 512V334" stroke="#b8c9c0" stroke-width="5"/>
+<path d="M560 512h880M640 512l-190 288" fill="none" stroke="#fff" stroke-width="7" opacity=".9"/>
+<g><ellipse cx="790" cy="704" rx="62" ry="11" fill="#06351f" opacity=".45"/><path fill="#ff5a1f" d="M732 700l38-112q8-10 16 0l38 112z"/><path fill="#d8400c" d="M786 588l38 112h-30z"/><path fill="#fff" d="M752 642h52l8 24h-68z"/><path fill="#ff5a1f" d="M716 698h124v11H716z"/></g>
+<g transform="translate(230 210) scale(.55)"><path fill="#ff5a1f" d="M732 700l38-112q8-10 16 0l38 112z"/><path fill="#fff" d="M752 642h52l8 24h-68z"/><path fill="#d8400c" d="M716 698h124v11H716z"/></g>
+<ellipse cx="1170" cy="752" rx="205" ry="25" fill="#06351f" opacity=".5"/><circle cx="1130" cy="590" r="165" fill="url(#ball)"/>
+<g clip-path="url(#c)"><g fill="#10281d"><path d="M1100 530l68-10 34 57-42 55-66-22z"/><path d="M1040 425l78-12 10 36-46 34-62-20zM1240 480l70 0v110l-46-30zM960 560l42-10 22 62-26 52-50-20zM1150 720l72-26 40 40-80 60zM1030 700l40 26 0 50-80-30z"/></g><path d="M1100 530l-18-47M1168 520l72-40M1202 577l62-17M1160 632l62 62M1094 610l-70 2M1160 632l-10 88" stroke="#10281d" stroke-width="5"/><path fill="#073f26" opacity=".17" d="M1280 480q30 210-190 270-70 14-120-40l40 80h330V470z"/></g>
+</svg>
+<nav><b data-c="brand"></b><a href="#offers">Coaching</a><a href="#classes">Classes</a><a class="keep" href="#signup">Sign up</a></nav>
+<div class="hero"><h1><span>One-on-one</span> <span>soccer coaching</span></h1><p>I'm Dylan, a soccer coach in <span data-c="area"></span>. I help players get better, one at a time.</p><div class="row"><a class="btn" href="#signup">Sign up</a><a class="btn alt" id="message" href="#contact">Message me</a></div></div>
+</header>
+<main>
+<section id="offers" class="band"><div class="wrap"><h2>What I offer</h2><div class="three" id="list"></div></div></section>
+<section class="band"><div class="wrap"><h2>How it works</h2><ol class="steps">
+<li><svg viewBox="0 0 70 62"><rect x="4" y="6" width="62" height="42" rx="9" fill="#0c6b3c"/><path fill="#0c6b3c" d="M16 44v17l18-15z"/><path d="M17 20h36M17 32h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><h3>Tell me about the player</h3><p>Fill in the short form. It takes about a minute.</p></li>
+<li><svg viewBox="0 0 70 62"><rect x="6" y="9" width="58" height="50" rx="7" fill="#0c6b3c"/><path d="M6 24h58" stroke="#fff" stroke-width="5"/><path d="M21 3v12M49 3v12" stroke="#073f26" stroke-width="6" stroke-linecap="round"/><circle cx="46" cy="42" r="8" fill="#ffd43a"/></svg><h3>We set a time and place</h3><p>I'll reply to agree on a day, a field and what to bring.</p></li>
+<li><svg viewBox="0 0 70 62"><path fill="#ff5a1f" d="M20 56l13-46q3-5 6 0l13 46z"/><path fill="#fff" d="M28 31h16l3 11H25z"/><path fill="#073f26" d="M10 54h52v6H10z"/></svg><h3>Train and improve</h3><p>Show up with water and a ball if you have one, and we'll get to work.</p></li>
+</ol></div></section>
+<section id="classes" class="band"><div class="wrap"><h2>Classes and courses</h2><div id="sched"></div></div></section>
+<section id="signup" class="band"><div class="wrap two"><div><h2>Sign up</h2><p>Fill this in and I'll get back to you to set up a time. Just have a question? Message me instead.</p><div class="contact" id="contact"></div></div>
+<form id="form"><label>Your name (parent or guardian if under 18)<input id="parent" autocomplete="name" required maxlength="80"></label>
+<label>Phone or email<input id="reach" required maxlength="100"></label>
+<div class="pair"><label>Player's first name<input id="player" required maxlength="40"></label><label>Player's age<input id="age" type="number" min="2" max="99" inputmode="numeric" required></label></div>
+<label>What are you interested in?<select id="kind"></select></label>
+<label>Best days and times<input id="when" maxlength="120" placeholder="Weekday evenings"></label>
+<label>Anything else? (optional)<textarea id="note" maxlength="600"></textarea></label>
+<button class="btn" type="submit">Write my message</button>
+<div id="ready" role="status" hidden><strong>Your message is ready. Send it to finish signing up:</strong><pre id="msg"></pre><div class="row" id="send"></div></div></form></div></section>
+</main><footer><span data-c="brand"></span> · <span data-c="area"></span></footer>
+<script>
+/* ===== EDIT YOUR DETAILS HERE. Anything left as "" shows as a highlighted blank. ===== */
+const SITE = {
+  brand: "Coach Dylan Soccer",
+  area: "Tallahassee",  // where you coach
+  phone: "850-509-4744",            // e.g. "850-555-0100"
+  email: "soccerfandylan123@gmail.com",
+  instagram: "",        // just the handle, no @
+  offers: [
+    { name: "One-on-one", text: "The whole session is about you: dribbling, passing, shooting, footwork or confidence.", price: "" },
+    { name: "Classes and courses", text: "Sign up for a class or a course of sessions. Message me to find out what's coming up.", price: "" },
+  ],
+  classes: [            // e.g. { name: "Ball control course", when: "Saturdays, 10 am", ages: "Ages 6 to 9", spots: "8 spots" },
+  ],
+};
+</script>
+<script>{
+const $ = i => document.getElementById(i), make = (t, x, c) => { const e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e };
+const fill = (e, v, hint) => { e.textContent = v || hint; e.classList.toggle("blank", !v) };
+const hints = { brand: "Your business name", area: "Your area" };
+document.querySelectorAll("[data-c]").forEach(e => fill(e, SITE[e.dataset.c], hints[e.dataset.c]));
+if (SITE.brand) document.title = SITE.brand;
+$("draft").hidden = !!(SITE.phone || SITE.email);
+for (const o of SITE.offers) { const a = make("article"), p = make("p"), s = make("span"); s.textContent = o.price || "Message me for pricing"; p.append(s); a.append(make("h3", o.name), make("p", o.text), p); $("list").append(a); $("kind").append(make("option", o.name)) }
+if (SITE.classes.length) for (const c of SITE.classes) { const d = make("div", "", "class"), t = make("div"), b = make("a", "Sign up", "btn alt"); b.href = "#signup"; b.onclick = () => { $("kind").value = c.name }; t.append(make("h3", c.name), make("p", [c.when, c.ages, c.spots].filter(Boolean).join(" · "))); d.append(t, b); $("sched").append(d); $("kind").append(make("option", c.name)) }
+else { const d = make("div", "", "empty"), b = make("a", "Tell me you're interested", "btn alt"); b.href = "#signup"; b.onclick = () => { $("kind").selectedIndex = SITE.offers.length - 1 }; d.append(make("p", "New dates are on the way. Sign up now and I'll let you know when the next class opens."), b); $("sched").append(d) }
+const link = (text, href) => { const a = make("a", text); a.href = href; return a }, C = $("contact"), tel = SITE.phone.replace(/[^\d+]/g, "");
+if (tel) C.append(link(SITE.phone, "tel:" + tel)); if (SITE.email) C.append(link(SITE.email, "mailto:" + SITE.email));
+if (SITE.instagram) C.append(link("@" + SITE.instagram, "https://www.instagram.com/" + encodeURIComponent(SITE.instagram)));
+if (tel && matchMedia("(pointer: coarse)").matches) $("message").href = "sms:" + tel; else if (SITE.email) $("message").href = "mailto:" + SITE.email;
+if (!C.children.length) { const p = make("p"); p.append(make("span", "Your phone or email goes here", "blank")); C.append(p) }
+$("form").addEventListener("input", () => { $("ready").hidden = true });
+$("form").addEventListener("submit", e => { e.preventDefault();
+  const v = i => $(i).value.trim();
+  const m = ["Hi! I'd like to sign up for soccer coaching.", "Name: " + v("parent"), "Contact: " + v("reach"), "Player: " + v("player") + ", age " + v("age"), "Interested in: " + v("kind"), v("when") && "Best times: " + v("when"), v("note") && "Notes: " + v("note")].filter(Boolean).join("\n");
+  $("msg").textContent = m; const box = $("send"); box.replaceChildren();
+  const add = (t, h) => { const a = link(t, h); a.className = "btn"; box.append(a) };
+  if (tel) add("Send as a text", "sms:" + tel + "?&body=" + encodeURIComponent(m));
+  if (SITE.email) add("Send as an email", "mailto:" + SITE.email + "?subject=" + encodeURIComponent("Soccer coaching sign-up") + "&body=" + encodeURIComponent(m));
+  if (!tel && !SITE.email) box.append(make("span", "Send buttons appear once a phone or email is added", "blank"));
+  const cp = make("button", "Copy message", "btn alt"); cp.type = "button"; cp.onclick = async () => { try { await navigator.clipboard.writeText(m); cp.textContent = "Copied" } catch { cp.textContent = "Select the text to copy" } }; box.append(cp);
+  $("ready").hidden = false; $("ready").scrollIntoView({ block: "nearest" }) });
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
